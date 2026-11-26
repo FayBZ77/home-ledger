@@ -2,7 +2,7 @@
 // and add a bill. Paid bills are struck through on the calendar and in the list.
 
 import { getState, newId, save, month } from './store.js';
-import { money, monthLabel } from './format.js';
+import { money, monthLabel, ordinal } from './format.js';
 import { rerender } from './main.js';
 
 let selectedDay = 26;
@@ -54,7 +54,7 @@ export function template() {
     '<div class="card"><h2>' + monthLabel(year, monthIndex) + '</h2>' +
     '<div class="calendar">' + cells + '</div>' +
     '<p class="muted" style="margin-top:10px">Tap a day to see its bills. Today is the 26th.</p></div>' +
-    '<div class="card"><h2>Bills on the ' + selectedDay + 'th</h2><ul class="clean">' + selectedList + '</ul>' +
+    '<div class="card"><h2>Bills on the ' + ordinal(selectedDay) + '</h2><ul class="clean">' + selectedList + '</ul>' +
     '<h3 style="margin-top:18px">Add a bill</h3>' +
     '<form id="add-bill"><div class="form-row">' +
     '<div class="grow"><label for="ab-name">Bill name</label><input id="ab-name" required maxlength="60" placeholder="e.g. Water — City Water"></div>' +

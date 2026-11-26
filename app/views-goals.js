@@ -26,7 +26,7 @@ export function template() {
       '<button type="submit" class="small">Add to goal</button></form>' +
       '<form class="inline-form" data-edit-target="' + g.id + '">' +
       '<label for="target-' + g.id + '" class="muted">New target ($)</label>' +
-      '<input id="target-' + g.id + '" type="number" min="1" step="50" value="' + g.target + '" required>' +
+      '<input id="target-' + g.id + '" type="number" min="1" step="1" value="' + g.target + '" required>' +
       '<button type="submit" class="small secondary">Update target</button></form>' +
       '<p style="margin-top:10px"><button type="button" class="ghost" data-remove-goal="' + g.id + '">Retire this goal</button></p>' +
       '</article>';
@@ -40,8 +40,8 @@ export function template() {
     '<section class="card" style="margin-top:16px"><h2>Start a new goal</h2>' +
     '<form id="new-goal"><div class="form-row">' +
     '<div class="grow"><label for="ng-name">Goal name</label><input id="ng-name" required maxlength="60" placeholder="e.g. Christmas fund"></div>' +
-    '<div><label for="ng-target">Target ($)</label><input id="ng-target" type="number" min="1" step="50" required placeholder="1000"></div>' +
-    '<div><label for="ng-saved">Already saved ($)</label><input id="ng-saved" type="number" min="0" step="10" value="0" required></div>' +
+    '<div><label for="ng-target">Target ($)</label><input id="ng-target" type="number" min="1" step="1" required placeholder="1000"></div>' +
+    '<div><label for="ng-saved">Already saved ($)</label><input id="ng-saved" type="number" min="0" step="1" value="0" required></div>' +
     '<div><label for="ng-note">Why it matters</label><input id="ng-note" maxlength="80" placeholder="e.g. No credit-card Christmas"></div>' +
     '<div><button type="submit">Add goal</button></div>' +
     '</div><p class="muted" id="ng-msg" style="margin:8px 0 0"></p></form></section>';

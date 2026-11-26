@@ -142,10 +142,10 @@ ul.clean li:last-child { border-bottom: 0; }
 .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: baseline; }
 
 /* Calendar */
-.calendar { display: grid; grid-template-columns: repeat(7, 1fr); gap: 4px; }
+.calendar { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
 .cal-head { font-size: .78rem; font-weight: 700; text-transform: uppercase; color: var(--ink-soft); text-align: center; padding: 4px 0; }
 .cal-day {
-  min-height: 64px; border: 1px solid #efe8d6; border-radius: 9px; background: #fff;
+  min-width: 0; min-height: 64px; border: 1px solid #efe8d6; border-radius: 9px; background: #fff;
   padding: 5px 6px; font-size: .85rem; text-align: left; cursor: pointer; color: var(--ink);
 }
 .cal-day:hover { border-color: var(--pine); }

@@ -82,6 +82,10 @@ export function mount(root) {
       save();
       rerender();
     });
+    // Enter applies the new figure at once, instead of waiting for a blur.
+    input.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter') input.blur();
+    });
   });
 
   root.querySelectorAll('[data-income-amount]').forEach((input) => {
