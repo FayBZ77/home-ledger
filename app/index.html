@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeLedger — Household Budget for the Marlow Family</title>
+<meta name="description" content="HomeLedger is the Marlow household's working budget: a monthly planner, an expense tracker, savings goals, bill reminders and reports — all in one place, all offline.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#/" aria-label="HomeLedger home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30"><rect x="2" y="14" width="28" height="14" rx="3" fill="#f4ead8"/><path d="M4 16 16 5l12 11" fill="none" stroke="#f4ead8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><rect x="12" y="19" width="8" height="9" rx="1.5" fill="#1d4a3a"/></svg>
+      </span>
+      <span class="brand-text"><strong>HomeLedger</strong><small>The Marlow household budget</small></span>
+    </a>
+    <nav class="main-nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/planner" data-nav="planner">Budget planner</a>
+      <a href="#/expenses" data-nav="expenses">Expenses</a>
+      <a href="#/goals" data-nav="goals">Savings goals</a>
+      <a href="#/bills" data-nav="bills">Bills &amp; calendar</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view" aria-live="polite"></main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <p><strong>HomeLedger</strong> — a household budget that lives on this device. Figures are the Marlow
+    family's sample month, November 2026. Everything you change is saved in this browser only;
+    nothing leaves the device and nothing is fetched from the network.</p>
+    <p><a href="#/reports">Monthly reports</a> · <a href="#/planner">Plan next month</a> ·
+    <button type="button" class="link-button" id="reset-demo">Reset sample data</button></p>
+  </div>
+</footer>
+<script type="module" src="main.js"></script>
+</body>
+</html>
